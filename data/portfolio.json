@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Forma Objects", "category": "branding", "type": "Айдентика · 2026", "description": "Визуальный язык для предметов, созданных на стыке ремесла и технологий.", "color": "sand", "symbol": "F.", "number": "01" },
+  { "id": 2, "title": "Northline", "category": "web", "type": "Веб-дизайн · 2026", "description": "Цифровая витрина архитектурного бюро с акцентом на форму и пространство.", "color": "blue", "symbol": "NORTH\nLINE", "number": "02" },
+  { "id": 3, "title": "Morrow App", "category": "digital", "type": "Digital-продукт · 2025", "description": "Приложение, которое помогает планировать день без лишнего шума.", "color": "lime", "symbol": "morrow°", "number": "03" },
+  { "id": 4, "title": "Atelier 17", "category": "branding", "type": "Брендинг · 2025", "description": "Новая айдентика камерного пространства современной культуры.", "color": "pink", "symbol": "A17", "number": "04" },
+  { "id": 5, "title": "Sonder Space", "category": "web", "type": "Веб-дизайн · 2025", "description": "Сайт для сети пространств, где город встречается с природой.", "color": "violet", "symbol": "sonder", "number": "05" },
+  { "id": 6, "title": "Good Habit", "category": "digital", "type": "Digital-кампания · 2025", "description": "Коммуникационная платформа о маленьких привычках с большим эффектом.", "color": "orange", "symbol": "GOOD\nHABIT", "number": "06" }
+]
